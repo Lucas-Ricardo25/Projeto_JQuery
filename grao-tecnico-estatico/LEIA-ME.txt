@@ -1,0 +1,4 @@
+VERSÃO ESTÁTICA (apenas para testes)
+Abra index.html com dois cliques no navegador. É preciso internet (jQuery via CDN).
+O PHP é simulado com JavaScript/localStorage em assets/js/app.js.
+Para entregar a atividade, use a versão PHP (inscricao-cursos.zip).

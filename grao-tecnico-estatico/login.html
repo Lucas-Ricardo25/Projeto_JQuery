@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar | Grão Técnico</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topo"><div class="container barra">
+  <a class="logo" id="logo" href="index.html" title="Grão Técnico">
+    <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b7a4a"/><path d="M16 25v-9m0 0c0-4 3-7 8-7 0 5-3 7-8 7zm0 2c0-3-2-5-6-5 0 4 2 5 6 5z" fill="none" stroke="#d9f5e3" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Grão<b>Técnico</b></span></a>
+  <nav>
+    <a href="index.html#cursos">Cursos</a><a href="index.html#como-funciona">Como funciona</a>
+    <a class="so-logado" href="boas-vindas.html" hidden>Minha área</a>
+    <a class="btn btn-sm btn-outline so-logado" id="sair" href="#" hidden>Sair</a>
+    <a class="so-visitante" href="login.html">Entrar</a>
+    <a class="btn btn-sm so-visitante" href="index.html#inscricao">Inscreva-se</a>
+  </nav></div></header>
+<main class="secao"><div class="container estreito"><div class="cartao"><h1>Entrar na minha conta</h1>
+<form id="form-login" novalidate>
+<div class="campo"><label for="email">E-mail</label><input type="email" id="email" name="email"></div>
+<div class="campo"><label for="senha">Senha</label><div class="senha-box"><input type="password" id="senha" name="senha"><button type="button" class="ver-senha" data-alvo="#senha">mostrar</button></div></div>
+<p id="mensagem" class="mensagem info">Informe seu e-mail e senha.</p>
+<div class="acoes"><button type="submit" class="btn">Entrar</button></div>
+<p class="pequeno centro">Ainda não tem conta? <a href="index.html#inscricao">Inscreva-se</a></p></form></div></div></main>
+<footer class="rodape"><div class="container">
+  <p><strong>Grão Técnico</strong> — Escola de Educação Profissional (projeto didático, paródia fictícia).</p>
+  <p class="pequeno" title="Psiu... tente clicar 5 vezes na logo ou digitar a palavra &quot;jogar&quot;.">© <span id="ano"></span> Grão Técnico • Cultivando profissionais de tecnologia</p>
+</div></footer>
+<div id="banner-queda" class="banner-queda" hidden><span id="texto-queda">O sistema parece estar fora do ar. Enquanto ele não volta, que tal um jogo?</span><button type="button" class="btn btn-sm" id="jogar-queda">Jogar enquanto espero</button></div>
+<div id="modal-jogo" class="modal" hidden><div class="modal-caixa">
+  <button type="button" class="fechar" id="fechar-jogo" aria-label="Fechar">&times;</button>
+  <h3>Cobrinha do Grão</h3><p class="pequeno">Colete os grãos sem bater nas paredes nem em você mesmo. Use as setas, WASD ou os botões.</p>
+  <div class="placar">Grãos: <b id="pontos">0</b> &nbsp;•&nbsp; Recorde: <b id="recorde">0</b></div>
+  <canvas id="tela" width="300" height="300"></canvas>
+  <div class="direcional"><button type="button" data-d="cima">▲</button><div><button type="button" data-d="esq">◀</button><button type="button" data-d="baixo">▼</button><button type="button" data-d="dir">▶</button></div></div>
+  <button type="button" class="btn" id="iniciar-jogo">Iniciar</button></div></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="assets/js/script.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/jogo.js"></script>
+</body></html>
